@@ -1,0 +1,17 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.container {
+  max-width: 1280px; /* stop container from getting too wide */
+  margin-inline: auto; /* centers horizontally */
+  padding-inline: 68px; /* left/right padding */
+  width: 100%;
+}

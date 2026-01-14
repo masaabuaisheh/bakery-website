@@ -1,0 +1,44 @@
+.featured-treats-section {
+  padding: 80px 0 0 0;
+  text-align: center;
+}
+
+.featured-treats-section h2 {
+  padding-bottom: 80px;
+  font-size: 54px;
+  font-family: "Sansita Swashed", system-ui;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.featured-treats-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.featured-treats-images {
+  display: flex;
+  flex-direction: column;
+}
+
+.featured-treats-data {
+  display: flex;
+  justify-content: space-around;
+  padding-top: 10px;
+}
+
+.featured-treats-data h3 {
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 24px;
+}
+
+.featured-treats-data p {
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 24px;
+}

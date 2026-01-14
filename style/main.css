@@ -1,0 +1,10 @@
+@import url(base/layout.css);
+
+@import url(sections/header.css);
+@import url(sections/top-products.css);
+@import url(sections/adv-section.css);
+@import url(sections/explore-more-section.css);
+@import url(sections/about-us-section.css);
+@import url(sections/featured-treats-section.css);
+
+@import url(sections/footer.css);

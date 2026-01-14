@@ -1,0 +1,52 @@
+.adv-section {
+  padding-top: 80px;
+  position: relative;
+}
+
+.adv-bg img {
+  max-width: 100%;
+  min-width: 100%;
+}
+
+.adv-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.adv-content h3 {
+  font-family: "Sansita Swashed", system-ui;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 40px;
+  color: #933c24;
+  letter-spacing: 2px;
+  padding-top: 70px;
+}
+
+.adv-content p {
+  color: #5d5d5d;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 18px;
+  width: 250px;
+}
+
+.adv-content .learn-more {
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 14px 8px 14px 8px;
+  background-color: #933c24;
+  color: #f5f5f5;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  width: 150px;
+}
